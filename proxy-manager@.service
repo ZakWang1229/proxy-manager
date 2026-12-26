@@ -1,0 +1,14 @@
+[Unit]
+Description=Proxy Manager loopback listeners
+After=network-online.target
+Wants=network-online.target
+[Service]
+User=%i
+WorkingDirectory=/home/%i/.secrets/proxy_manager
+ExecStart=/home/%i/.local/bin/sing-box run -c config.json
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+UMask=0077
+[Install]
+WantedBy=multi-user.target

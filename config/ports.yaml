@@ -1,0 +1,4 @@
+7890: {name: AI, provider: 美国洛杉矶住宅 IP (仅ai)}
+7899: {name: 直连, direct: true}
+7891: {name: 魔戒自动, provider: 魔戒, auto: true}
+7892: {name: 魔戒手动, provider: 魔戒}

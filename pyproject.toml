@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proxy-manager"
+version = "0.1.0"
+description = "Manage local sing-box ports and subscription nodes"
+requires-python = ">=3.10"
+dependencies = ["PyYAML>=6.0,<7"]
+
+[project.scripts]
+proxy_manager = "proxy_manager_app.proxy_manager:main"
+proxy-manager = "proxy_manager_app.proxy_manager:main"
+
+[tool.setuptools]
+packages = ["proxy_manager_app"]
+package-dir = {proxy_manager_app = "."}
+
+[tool.setuptools.package-data]
+proxy_manager_app = ["config/*.yaml"]
+

@@ -1,0 +1,15 @@
+<service>
+  <id>ProxyManagerBox</id>
+  <name>Proxy Manager - sing-box</name>
+  <description>Standalone sing-box managed by proxy_manager.</description>
+  <executable>%BASE%\sing-box.exe</executable>
+  <arguments>run -D "%BASE%\data" -c "%BASE%\data\config.json"</arguments>
+  <workingdirectory>%BASE%\data</workingdirectory>
+  <startmode>Automatic</startmode>
+  <onfailure action="restart" delay="10 sec"/>
+  <onfailure action="restart" delay="30 sec"/>
+  <onfailure action="restart" delay="60 sec"/>
+  <logpath>%BASE%\logs</logpath>
+  <log mode="roll-by-size"><sizeThreshold>3072</sizeThreshold><keepFiles>3</keepFiles></log>
+</service>
+
